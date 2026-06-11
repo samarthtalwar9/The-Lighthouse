@@ -1,4 +1,4 @@
-# 🌊 The Lighthouse | Fine Dining Restaurant Website
+ # 🌊 The Lighthouse | Fine Dining Restaurant Website
 
 <div align="center">
 
